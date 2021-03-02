@@ -20,7 +20,9 @@ End Time: 9:50pm
 
  
 
-Action	Allocated team member(s)	deadline
-Coding Convention part 1	 FAP	06/03/2021
-Coding Convention part 1	NS	06/03/2021
+|Action	|Allocated team member(s)|	deadline|
+|-------|-----------------------|---------------|
+|Coding Convention part 1|	 FAP|	06/03/2021|
+|------------------------|----------|-------------|
+|Coding Convention part 2|	NS|	06/03/2021|
 
