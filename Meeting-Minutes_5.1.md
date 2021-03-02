@@ -5,7 +5,6 @@ End Time: 9:40pm
 
 ## Decisions
 
-=========
 
 * For documentation, we have selected 3 tools(Pycco,pydoc, Sphinx)
 * Neelima Monjush Preeti will work on sphinx
