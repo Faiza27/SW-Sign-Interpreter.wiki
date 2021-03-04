@@ -4,21 +4,19 @@ Python is a scripting language and it is quite simple.To ensure properly formatt
 
 
 ## Variable Naming Convention:
-A variable can have a short name with lower case (like x and y) or a more descriptive name (age, carname, total_volume)  .In python variable we don’t have to define the type of variable.
-For example, if we write
-x=3;
-The python interpreter detect it as an integer,or if we declare
-x=”Apple”
-The type of variable x is considered as string
+Variable names should be meaningful. Instead of x, we can write first_number.
+
 Rules for Python variables:
-A variable name must start with a letter or the underscore character
-A variable name cannot start with a number
-A variable name can only contain alpha-numeric characters and underscores (A-z, 0-9, and _ )
-Variable names are case-sensitive (age, Age and AGE are three different variables)
+* A variable name must start with a letter or the underscore character
+* A variable name cannot start with a number
+* A variable name can only contain alpha-numeric characters and underscores (A-z, 0-9, and _ )
+* Variable names are case-sensitive (age, Age and AGE are three different variables)
+* Variables can't start with $, &, % characters
+##Example:
 
 
 ## Method Naming Convention:
-Method names should have lowercase letters with words separately by underscores.To avoid name clashes with subclasses,use two leading underscores to invoke Python’s naming convention.Non-public method should begin with a single underscore.
+Method names should have lowercase letters with words separately by underscores.To avoid name clashes with sub-classes,use two leading underscores to invoke Python’s naming convention.Non-public method should begin with a single underscore.
 ### Example:
             class Pet(object):        #This is class
             def my_method(self):      #This is method
@@ -31,13 +29,13 @@ Output: I am a Cat
 
 Constants are usually defined on a module level and written in all capital letters with underscores separating words.
 ### Example:
-            MAX_OVERFLOW 
-            TOTAL.
+            PI = 3.14
+            MAX_NUMBER = 1000
 
 ## Class Naming Convention:
-Start each word with a capital letter. Do not separate words with underscores. This style is called pascal case.
+Start each word with a capital letter. Do not separate words with underscores. Class names should normally use the CapWords convention..
 ### Example:
-Model , MyClass, CoffeeMachine etc.
+            class CoffeeMachine:
 
 ## Indentation:
 
