@@ -35,7 +35,7 @@ MAX_OVERFLOW
  TOTAL.
 
 ## Class Naming Convention:
-Start each word with a capital letter. Do not separate words with underscores. This style is called camel case.
+Start each word with a capital letter. Do not separate words with underscores. This style is called pascal case.
 ### Example:
 Model , MyClass, CoffeeMachine etc.
 
