@@ -20,19 +20,19 @@ Variable names are case-sensitive (age, Age and AGE are three different variable
 ## Method Naming Convention:
 Method names should have lowercase letters with words separately by underscores.To avoid name clashes with subclasses,use two leading underscores to invoke Python’s naming convention.Non-public method should begin with a single underscore.
 ### Example:
-class Pet(object):#This is class
-   def my_method(self):#This is method
-      print("I am a Cat")
-cat = Pet()
-cat.my_method()
+            class Pet(object):        #This is class
+            def my_method(self):      #This is method
+                print("I am a Cat")
+            cat = Pet()
+            cat.my_method()
 Output: I am a Cat
 
 ## Constant Naming Convention:
 
 Constants are usually defined on a module level and written in all capital letters with underscores separating words.
 ### Example:
-MAX_OVERFLOW 
- TOTAL.
+            MAX_OVERFLOW 
+            TOTAL.
 
 ## Class Naming Convention:
 Start each word with a capital letter. Do not separate words with underscores. This style is called pascal case.
@@ -43,8 +43,8 @@ Model , MyClass, CoffeeMachine etc.
 
 Indentation refers to the spaces at the beginning of a code line. Python uses indentation to indicate a block of code. In this project, we will use 4 spaces per indentation level. 
 ### Example:
-if number % 2 == 0: 
-    print(“Even number”) 
+             if number % 2 == 0: 
+                 print(“Even number”) 
  
 ## Imports:
 * Python modules can get access to code from another module by importing the file/function using the import keyword. 
