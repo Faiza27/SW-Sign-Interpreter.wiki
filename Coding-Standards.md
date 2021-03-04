@@ -12,7 +12,20 @@ Rules for Python variables:
 * A variable name can only contain alpha-numeric characters and underscores (A-z, 0-9, and _ )
 * Variable names are case-sensitive (age, Age and AGE are three different variables)
 * Variables can't start with $, &, % characters
-##Example:
+* If variables consist of multiple words, they must be joined using underscore (_) and not whitespaces.
+### Example:
+             #Legal variable names:
+              myvar = "John"
+              my_var = "John"
+              _my_var = "John"
+              myVar = "John"
+              MYVAR = "John"
+              myvar2 = "John"
+
+              #Illegal variable names:
+              2myvar = "John"
+              my-var = "John"
+              my var = "John"
 
 
 ## Method Naming Convention:
