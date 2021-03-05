@@ -18,6 +18,8 @@ Faiza (FF), Fariha (FAP), Sushmoy (SBR), Nazma (NS),Neelima (NMP).
 * Discuss about documentation tools
 * Created Trello card for these tasks
 *   Created   github   repo   and   added   other   team   members   ascollaborators
+
+
 |Action|Allocated team member(s)| deadline|
 |------|------------------------|---------|
 |Coding Convention| NS , FAP| 01/03/2021|
