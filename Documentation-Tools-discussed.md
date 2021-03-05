@@ -23,7 +23,7 @@ file)
 
 **Disadvantages:**
 * Supports only for python language
-* No styling property.
+* Poor styling property.
 
 
 # **Documentation tool Sphinx**
