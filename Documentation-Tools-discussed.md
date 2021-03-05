@@ -22,7 +22,7 @@ file)
 * Create and write on a particular file can be done by this
 
 **Disadvantages:**
-* No Version Control System.
+* Supports only for python language
 * No styling property.
 
 
