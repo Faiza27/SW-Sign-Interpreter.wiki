@@ -3,7 +3,7 @@
 
 ## Information Updates/Reminders
 
-=============================
+==================================
 * The next 2 days, we are going to work on the SRS of our project.
 
 
@@ -11,7 +11,7 @@
 
 ## Decisions Needed
 
-================
+=====================
 
 * Decision about documentation tool we will use in our project.
 
@@ -22,7 +22,7 @@
 
 ## General Items
 
-=============
+===================
 
 * Need Trello cards created for SRS and assign teammates on specific topics. 
 
