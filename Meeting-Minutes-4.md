@@ -8,7 +8,7 @@ Faiza (FF), Fariha (FAP), Sushmoy (SBR), Nazma (NS),Neelima (NMP).
 11:40pm
 ## Decisions
 =========
-* Decided   to   use   python   as   programming   language   for   thisproject.
+* Decided to use python as programming language for this project.
 * For framework AI opensource framework TensorFlow will be used.
 * Nazma and Promi will finish coding convention.
 * Faiza, Neelima and Sushmoy will finish documentation tools.
@@ -16,8 +16,8 @@ Faiza (FF), Fariha (FAP), Sushmoy (SBR), Nazma (NS),Neelima (NMP).
 =======
 * Write about coding convention
 * Discuss about documentation tools
-* Created Trello card for these tasks
-*   Created   github   repo   and   added   other   team   members   ascollaborators
+* Create Trello card for these tasks
+* Create github repo and added other team members as collaborators
 
 
 |Action|Allocated team member(s)| deadline|
