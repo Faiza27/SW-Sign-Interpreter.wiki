@@ -20,7 +20,7 @@ Faiza (FF), Fariha (FAP), Sushmoy (SBR), Nazma (NS),Neelima (NMP).
 *   Created   github   repo   and   added   other   team   members   ascollaborators
 |Action|Allocated team member(s)| deadline|
 |------|------------------------|---------|
-|Coding Convention| NS , FAP|01/03/2021|
-|Documentation tools |NMP,FF,SBR|01/03/2021|
-|Trello Board| Faiza(FF)|27/02/2021|
-|Github repo |Faiza(FF)|25/02/2021|
+|Coding Convention| NS , FAP| 01/03/2021|
+|Documentation tools| NMP,FF,SBR| 01/03/2021|
+|Trello Board| Faiza(FF)| 27/02/2021|
+|Github repo| Faiza(FF)| 25/02/2021|
