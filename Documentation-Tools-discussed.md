@@ -1,4 +1,4 @@
-**## **#**From 3 discused documentation tools, selected documentation tool is Sphinx**
+#**From 3 discused documentation tools, selected documentation tool is Sphinx**
 
 # **PyDoc For Python Code Documentation**
 
