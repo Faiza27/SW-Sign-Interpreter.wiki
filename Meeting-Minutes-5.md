@@ -1,9 +1,13 @@
-Date/Location: 28-02-2021, Google Meet
-Attendees: Fariha (FAP), Nazma (NS), Faiza Feroz (FF), Neelima Monjusha Preeti (NMP), Sushmoy Barua Rahul(SBR).
+## Date/Location:
+ 28-02-2021, Google Meet
+## Attendees:
+ Fariha (FAP), Nazma (NS), Faiza Feroz (FF), Neelima Monjusha Preeti (NMP), Sushmoy Barua Rahul(SBR).
 
-Start Time: 9.00pm
+## Start Time:
+ 9.00pm
 
-End Time: 9:50pm
+## End Time: 
+9:50pm
 
 ## Decisions
 
