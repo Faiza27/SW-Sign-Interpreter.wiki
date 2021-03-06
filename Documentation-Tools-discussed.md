@@ -38,11 +38,14 @@ First requirement needed to use Sphinx is python.
 
 * If python is installed through anaconda then command for installing Sphinx :
  
-  $`conda install sphinx`
+  `conda install sphinx`
 * For installing Sphnix with python package manager command for installing:
+
   `pip install -U Sphinx`
-  To check Sphnix is installed properly in system write:
-  `sphinx-quickstart`
+ 
+ To check Sphnix is installed properly in system write:
+ 
+ `sphinx-quickstart`
 
 After starting Sphinx it will ask some questions press enter then .
 
