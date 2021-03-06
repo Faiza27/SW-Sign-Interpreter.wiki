@@ -1,3 +1,5 @@
+#**From 3 discused documentation tools, selected documentation tool is Sphinx**
+
 # **PyDoc For Python Code Documentation**
 
 The pydoc module automatically generates documentation from Python modules. The documentation can be presented as pages of text on the console, served to a Web browser, or saved to HTML files. For modules, classes, functions, and methods, the displayed documentation is derived from the docstring ( __doc__ attribute) of the object, and recursively of its documentable members. Pydoc can be started with the following command(if python is installed)
