@@ -59,7 +59,7 @@ There will be questions for custom documentation . Answer them according to the 
 
 `Create Makefile? (y/n) [y]: y`
 
-`Create Windows command file(y/n) [y] : y(if in windows and &#39;n&#39; for linux or other operating system)`
+`Create Windows command file(y/n) [y] : y(if in windows and ### **y** ;nfor linux or other operating system)`
 
 After this , configuration is ready.
 
