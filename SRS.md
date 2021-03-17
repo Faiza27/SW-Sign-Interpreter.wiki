@@ -73,15 +73,82 @@ The user, speech and hearing-impaired person, wants to communicate with a normal
 
 ### 3.1  Functional Requirements
 
-### 3.1.1 Sign to Text:
 
-This feature will convert the recognized gesture into the textual meaning of the gesture and display the converted text to the user.
+### 3.1.1 Sign to Audio:
+This feature will convert the recognized gesture into the textual meaning of the gesture and then convert it into audio and output the converted audio to the user.<br>
 
-**3.1.1.1 Description and Priority** <br>
+**3.1.1.1 Description and Priority**
+System will recognize the appropriate movement of the hands and will search its database to match the movement with the pre-defined gestures. After matching system will add the meaning of the sign and parse it into audio format and output it in audio format.<br>
+
+**3.1.1.2 Stimulus**<br>
+
+**Data Flow:**<br>
+
+**Normal Flow of Events:**<br>
+1.User selects a voice personality.<br>
+2.select sign input.<br>
+3.select open camera option.<br>
+4.select output as audio.<br>
+5.User performs the movement.<br>
+6.Gesture is recognized and has a match.<br>
+7.Gesture is converted to a text file.<br>
+8.Text is parsed and converted to audio.<br>
+9.Audio is added to the file and outputs to user.<br>
+
+**Alternative flow of the events:**<br>
+
+1.Gesture could not be recognized due to background noise or standing out of device’s range.<br>
+2.User gets a feedback explaining the correct position or existence of noise in the background.<br>
+3.Connection lost . Try again Later.<br>
+
+**3.1.1.3. Functional Requirements:**<br>
+
+**REQ-1:**Performed movement must be a pre-defined movement in order to get the meaning of it as return value.<br>
+**REQ-2:**User should be positioned 6 (1.8 m) to 8(2.4 m) feet away from the system.<br>
+**REQ-3:**Background should be external noise free.<br>
+**REQ-4:**Internet connection must be there .<br>
+
+### 3.1.2. Audio to Sign:
+This feature will convert audio into text and then into sign gesture and display the output gesture to the user.<br>
+
+**3.1.2.1 Description and Priority**<br>
+
+System will parse the audio and after converting into text,search database for pre-defined gesture. After matching system will add sign of the text and show the output.<br>
+
+**3.1.2.2 Stimulus**<br>
+
+**Data Flow:**<br>
+
+**Normal Flow of Events:**<br>
+1.User selects a avatar.<br>
+2.User presses on microphone option as long as he/she speaks.<br>
+3.Release microphone and speech is stored locally.<br>
+4.Audio is converted to text.<br>
+5.Dependency parser for analyzing grammatical structure of the sentence and establishing relationship between words.<br>
+6.Text has a match and recognizes with pre-defined gesture.<br>
+7.The gesture is added to the file and displayed to the user.<br>
+
+**Alternative flow of the events:**<br>
+1.Converted text does not have a match with any pre-defined gesture in the database.<br>
+2.User gets a feedback to pronounce the sentence/word clearly or correct grammatical structure of sentence/-word.<br>
+3.User gets a feedback to reduce noise from background .<br>
+
+**3.1.2.3. Functional Requirements:**<br>
+**REQ-1:**Converted text must be in the database to match with a pre-defined gesture.<br>
+**REQ-2:**Text included in the database should be clear and concise and without ambiguity .<br>
+**REQ-3:**Noise free background and as close as possible to microphone for getting a match with converted text from database.<br>
+
+
+
+### 3.1.3 Sign to Text:
+
+This feature will convert the recognized gesture into the textual meaning of the gesture and display the converted text to the user.<br>
+
+**3.1.3.1 Description and Priority** <br>
 
 System will recognize the appropriate movement of the hands and will search its database to match the movement with the pre-defined gestures. After matching system will add the meaning of the sign and show the output. <br>
 
-**3.1.1.2 Stimulus** <br>
+**3.1.3.2 Stimulus** <br>
 
 **Data Flow:** <br>
 
@@ -100,21 +167,21 @@ System will recognize the appropriate movement of the hands and will search its 
 2.User gets a feedback explaining the correct position or existence of noise in the background.<br>
 2.Connection lost . Try again Later.<br>
 
-**3.1.1.3. Functional Requirements:**<br>
+**3.1.3.3. Functional Requirements:**<br>
 
 REQ-1:Performed movement must be a pre-defined movement in order to get the meaning of it as return value.<br>
 REQ-2:User should be positioned 6 (1.8 m) to 8(2.4 m) feet away from the system.<br>
 REQ-3:Internet connection must be there .<br>
 
-### 3.1.2. Text to sign:
+### 3.1.4. Text to sign:
 
 This feature will convert text into the sign gesture and display the output gesture to the user.<br>
 
-**3.1.2.1 Description and Priority**<br>
+**3.1.4.1 Description and Priority**<br>
 
-System will parse the text and search database for pre-defined gesture .After matching system will add signof the text and show the output.
+System will parse the text and search database for pre-defined gesture .After matching system will add sign of the text and show the output.
 <br>
-**3.1.2.2 Stimulus**<br>
+**3.1.4.2 Stimulus**<br>
 
 **Data Flow:**<br>
 
@@ -129,21 +196,21 @@ System will parse the text and search database for pre-defined gesture .After ma
 1.Text doesn’t have a match with any pre-defined gesture in the database.<br>
 2.User gets a feedback explaining to change word or type synonyms of that sentence or word to match output.<br>
 
-**3.1.2.3. Functional Requirements:**<br>
+**3.1.4.3. Functional Requirements:**<br>
 
 **REQ-1:** Inputted text must be in the database to match with a pre-defined gesture.<br>
 **REQ-2:** Text included in the database should be clear and concise and without ambiguity .<br>
 **REQ-3:** Internet connection must be there.<br>
 
-### 3.1.3. Choose Avatar:
+### 3.1.5. Choose Avatar:
 
 This feature will choose an avatar for the user to display the sign gestures.<br>
 
-**3.1.3.1 Description and priority:**<br>
+**3.1.5.1 Description and priority:**<br>
 
 System will provide a few avatars e.g male, female, kid and after selecting the avatar the sign outputs will be shown according to the avatar.<br>
 
-**3.1.3.2 Stimulus:**<br>
+**3.1.5.2 Stimulus:**<br>
 
 **Data flow**<br>
 
@@ -156,15 +223,15 @@ System will provide a few avatars e.g male, female, kid and after selecting the 
 
 There’s no alternative flow for this functionality.<br>
 
-### 3.1.4. Voice personality:<br>
+### 3.1.6. Voice personality:<br>
 
 This feature will choose a voice personality for the user to output audio, converted from sign gestures.<br>
 
-**3.1.4.1 Description and priority:**<br>
+**3.1.6.1 Description and priority:**<br>
 
 System will provide some voice personalities. After the user chooses their preferred voice personality, the audio output will be played with that voice.<br>
 
-**3.1.4.2 Stimulus:**<br>
+**3.1.6.2 Stimulus:**<br>
 
 **Data flow:**<br>
 
@@ -207,11 +274,11 @@ System will detect the audio from the recording file and recognize the matched s
 
 This feature will show the sign output again which was just shown on display.<br>
 
-**3.1.7.1 Description and priority:**<br>
+**3.1.8.1 Description and priority:**<br>
 
 System will store every sign output as cache and delete the second last sign every time after the last sign encounters. Then it will show the stored sign using the avatar.<br>
 
-**3.1.7.2 Stimulus:**
+**3.1.8.2 Stimulus:**
 
 **Data flow:**
 
@@ -220,10 +287,10 @@ System will store every sign output as cache and delete the second last sign eve
 2.User sees the previous sign through the selected avatar.<br>
 
 **Alternative flow of the events:**<br>
-1.If the system can’t store the sign then an error message will show "Failed to reload. Please input again."
-2.If the sign output isn’t produced then an error message will show "Couldn’t find match. Please try again."
+1.If the system can’t store the sign then an error message will show "Failed to reload. Please input again."<br>
+2.If the sign output isn’t produced then an error message will show "Couldn’t find match. Please try again."<br>
 
-**3.3.1.7.3. Functional Requirements:**
+**3.1.8.3. Functional Requirements:**<br>
 
 **REQ-1:** Sign output must be produced.<br>
 **REQ-2:** Showing though avatar must be functional.<br>
@@ -315,9 +382,9 @@ For the time being, we will use TensorFlow to control the input stream and the p
 - Databases software:  AWS, Google cloud <br>
 ### 2. Hardware interface requirement:<br>
 - Initially windows operating system through user's default web browser <br>
-- Later on the android version will be released
+- Later on the android version will be released.<br>
 
 ### 3. External interface requirement:<br>
-- Here the first external requirement is a cloud database. The database will accept sign and validate with the predefined signs. 
+- Here the first external requirement is a cloud database. The database will accept sign and validate with the predefined signs. <br>
 - The second requirement is specific associated third-party software. <br>
 
