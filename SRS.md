@@ -64,7 +64,7 @@ The user, speech and hearing-impaired person, wants to communicate with a normal
 **4. Lack of sufficient light:** As per the system it is built on recognising the hand gestures of the user. So sufficient lighting is a must to have the correct interpretation. <br><br>
 **5. Background Noise:** To communicate using audio messages, it is mandatory to have a quiet background. <br><br>
 **6. Dependency on the third-party tool:** As per our feature of having an association with online meeting platforms like( Zoom, Google Meet) we are dependent on their input form for interpretation and connectivity issues for collaborating with us. <br><br>
-**7.** The user should stand between 1 to 1.5 meters away from the interface. The program will work on the PC environment mainly. <br><br>
+**7. Distance from device to object** The user should stand between 1 to 1.5 meters away from the interface. The program will work on the PC environment mainly. <br><br>
 
 
 ## Chapter 3
@@ -370,12 +370,7 @@ For the time being, we will use TensorFlow to control the input stream and the p
 4. Database will use sharding to be redundant to prevent loss of data.
 5. Backups of the databases should be done accordingly with the expansion of signs. <br>
 
-### 3.2.4 Safety Requirements: <br>
-1. System must have a secure database.
-2. Only the developer can modify or edit, delete the database. Users don't have access to modify them.
-3. The conversion which took place with the user, can't be decoded by an outside third party.
-
-### 3.2.5 Interface requirement:
+### 3.2.4 Interface requirement:
 ### 1. User interface requirement:<br>
 - Front-end software: React <br>
 - Back-end software: Node js, Django <br>
@@ -386,3 +381,35 @@ For the time being, we will use TensorFlow to control the input stream and the p
 
 ### 3. External interface requirement:<br>
 Here the first external requirement is a cloud database. The database will accept sign and validate with the predefined signs. Second requirement is specific associated third party software like Zoom, Google Meet.<br>
+
+### 3.2.5 Safety Requirements: <br>
+1. System must have a secure database.
+2. Only the developer can modify or edit, delete the database. Users don't have access to modify them.
+3. The conversion which took place with the user, can't be decoded by an outside third party.<br>
+
+##Appendices
+
+#Appendix A
+#Glossary
+
+**AWS** - Amazon Web Service
+
+**BSL** - Bangla Sign Language
+
+**CNN** - Convolutional Neural Network
+
+**Dataset** - A collection of data with a defined structure.
+
+**Hybrid App** - A hybrid app is a software application that combines elements of both native apps and web applications. Hybrid apps are essentially web apps that have been put in a native app shell. Once they are downloaded from an app store and installed locally, the shell is able to connect to whatever capabilities the mobile platform provides through a browser that’s embedded in the app. The browser and its plug-ins run on the back end and are invisible to the end user.
+
+**iOS** - iPhone Operating System.
+
+**PM** - Project Manager
+
+**Sharding** - Sharding is a method of splitting and storing a single logical dataset in multiple databases.
+
+**SRS** - Software Requirement Specification.
+
+**TensorFlow** - It is an open source artificial intelligence library, using data flow graphs to build models.
+
+
