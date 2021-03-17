@@ -283,5 +283,11 @@ i. Initially windows operating system through user's default web browser <br>
 ii. Later on the android version will be released
 
 ### 3. External interface requirement:<br>
-Here the first external requirement is a cloud database. The database will accept sign and validate with the predefined signs. The second requirement is specific associated third-party software. 
+Here the first external requirement is a cloud database. The database will accept sign and validate with the predefined signs. The second requirement is specific associated third-party software. <br>
+
+### 3.2.4 Safety Requirements: <br>
+1. System must have a secure database.
+2. Only the developer can modify or edit, delete the database. Users don't have access to modify them.
+3. The conversion which took place with the user, can't be decoded by an outside third party.
+
 
