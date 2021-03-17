@@ -279,11 +279,12 @@ For the time being, we will use TensorFlow to control the input stream and the p
 - Back-end software: Node js, Django <br>
 - Databases software:  AWS, Google cloud <br>
 ### 2. Hardware interface requirement:<br>
-i. Initially windows operating system through user's default web browser <br>
-ii. Later on the android version will be released
+- Initially windows operating system through user's default web browser <br>
+- Later on the android version will be released
 
 ### 3. External interface requirement:<br>
-Here the first external requirement is a cloud database. The database will accept sign and validate with the predefined signs. The second requirement is specific associated third-party software. <br>
+- Here the first external requirement is a cloud database. The database will accept sign and validate with the predefined signs. 
+- The second requirement is specific associated third-party software. <br>
 
 ### 3.2.4 Safety Requirements: <br>
 1. System must have a secure database.
