@@ -32,7 +32,7 @@ Project manager will overview the document and ensure that all the functional re
 
 ### 1.4  Product Scope
 
-The project which is going to be presented in this document is called Bengali Sign Language Interpreter. This application is planned to be used by hearing and speech impaired people in order to ease their life and express themselves to the rest of the world, and also government offices that should serve all of its citizens equally,private companies that want to reach and serve hearing and speech impaired people as well, organisations which aims to help hearing and speech-disordered people. The application will work as the person whose gestures to be recognized (called “user” here after) stand in front of the device(here web application). For system to specify the special points on the body, the user should stand in a certain position in order to track his/her body.After tracking the user’s body, system is ready to use.It will provide an output of what it sees in front of its camera in the form of the hand movements mainly on the body. The project will use the output come from using TensorFlow and will match them with the pre-defined gestures.In order to define gestures, we will use TensorFlow again, and store the output of each gesture to a database.After this when a user performs a gesture, the program will try to determine and match it with a pre-defined gesture.If successful , it will give the meaning of the gesture in text format or audio version as user chooses.Again if user types text or inputs audio by selecting an avatar output will be converted into Bengali sign language and avatar will show the output as sign language. In this project it is aimed to interpret Bengali Sign Language and translate it into a text/audio in Bengali only. Other languages will neither be considered as input language nor as output language. Obviously, our program will have some limitations like gestures based on finger movements, so the program will not cover abstract words of BSL. For the beginning the program will recognize only 10 gestures pre-defined. Yet, it will be possible to define more gestures once it is proved that the program works well enough. The program will work on PC environment mainly.
+The project which is going to be presented in this document is called Bengali Sign Language Interpreter. This application is planned to be used by hearing and speech impaired people in order to ease their life and express themselves to the rest of the world, and also government offices that should serve all of its citizens equally,private companies that want to reach and serve hearing and speech impaired people as well, organisations which aims to help hearing and speech-disordered people. The application will work as the person whose gestures to be recognised (called “user” here after) stand in front of the device(here web application). For system to specify the special points on the body, the user should stand in a certain position in order to track his/her body.After tracking the user’s body, system is ready to use.It will provide an output of what it sees in front of its camera in the form of the hand movements mainly on the body. The project will use the output come from using TensorFlow and will match them with the pre-defined gestures.In order to define gestures, we will use TensorFlow again, and store the output of each gesture to a database.After this when a user performs a gesture, the program will try to determine and match it with a pre-defined gesture.If successful , it will give the meaning of the gesture in text format or audio version as user chooses.Again if user types text or inputs audio by selecting an avatar output will be converted into Bengali sign language and avatar will show the output as sign language. In this project it is aimed to interpret Bengali Sign Language and translate it into a text/audio in Bengali only. Other languages will neither be considered as input language nor as output language. Obviously, our program will have some limitations like gestures based on finger movements, so the program will not cover abstract words of BSL. For the beginning the program will recognise only 10 gestures pre-defined. Yet, it will be possible to define more gestures once it is proved that the program works well enough. The program will work on PC environment mainly.
 
 ### 1.5  Risk Definition
 
@@ -61,7 +61,7 @@ The user, speech and hearing-impaired person, wants to communicate with a normal
 **1.  A Standard Language:** Every area in Bangladesh has a unique use of language.  Each region in Bangladesh has its own dialect. The process of using sound, pronunciation, expression differs from one to another. This will be a big challenge for us to overcome this complication, but for now, we are willing to focus on a standard version. <br><br>
 **2. Front-line User:** Our system is equally compatible for a normal person, but we are targeting speech &hearing impaired peoples as our primary users. <br><br>
 **3. Completion time:** As this will be the first attempt to make a complete interpreting system, this will require quite a bit of time to complete this system. <br><br>
-**4. Lack of sufficient light:** As per the system it is built on recognizing the hand gestures of the user. So sufficient lighting is a must to have the correct interpretation. <br><br>
+**4. Lack of sufficient light:** As per the system it is built on recognising the hand gestures of the user. So sufficient lighting is a must to have the correct interpretation. <br><br>
 **5. Background Noise:** To communicate using audio messages, it is mandatory to have a quiet background. <br><br>
 **6. Dependency on the third-party tool:** As per our feature of having an association with online meeting platforms like( Zoom, Google Meet) we are dependent on their input form for interpretation and connectivity issues for collaborating with us. <br><br>
 **7.** The user should stand between 1 to 1.5 meters away from the interface. The program will work on the PC environment mainly. <br><br>
@@ -75,10 +75,10 @@ The user, speech and hearing-impaired person, wants to communicate with a normal
 
 
 ### 3.1.1 Sign to Audio:
-This feature will convert the recognized gesture into the textual meaning of the gesture and then convert it into audio and output the converted audio to the user.<br>
+This feature will convert the recognised gesture into the textual meaning of the gesture and then convert it into audio and output the converted audio to the user.<br>
 
 **3.1.1.1 Description and Priority**
-System will recognize the appropriate movement of the hands and will search its database to match the movement with the pre-defined gestures. After matching system will add the meaning of the sign and parse it into audio format and output it in audio format.<br>
+System will recognise the appropriate movement of the hands and will search its database to match the movement with the pre-defined gestures. After matching system will add the meaning of the sign and parse it into audio format and output it in audio format.<br>
 
 **3.1.1.2 Stimulus**<br>
 
@@ -90,14 +90,14 @@ System will recognize the appropriate movement of the hands and will search its 
 3.select open camera option.<br>
 4.select output as audio.<br>
 5.User performs the movement.<br>
-6.Gesture is recognized and has a match.<br>
+6.Gesture is recognised and has a match.<br>
 7.Gesture is converted to a text file.<br>
 8.Text is parsed and converted to audio.<br>
 9.Audio is added to the file and outputs to user.<br>
 
 **Alternative flow of the events:**<br>
 
-1.Gesture could not be recognized due to background noise or standing out of device’s range.<br>
+1.Gesture could not be recognised due to background noise or standing out of device’s range.<br>
 2.User gets a feedback explaining the correct position or existence of noise in the background.<br>
 3.Connection lost . Try again Later.<br>
 
@@ -124,8 +124,8 @@ System will parse the audio and after converting into text,search database for p
 2.User presses on microphone option as long as he/she speaks.<br>
 3.Release microphone and speech is stored locally.<br>
 4.Audio is converted to text.<br>
-5.Dependency parser for analyzing grammatical structure of the sentence and establishing relationship between words.<br>
-6.Text has a match and recognizes with pre-defined gesture.<br>
+5.Dependency parser for analysing grammatical structure of the sentence and establishing relationship between words.<br>
+6.Text has a match and recognises with pre-defined gesture.<br>
 7.The gesture is added to the file and displayed to the user.<br>
 
 **Alternative flow of the events:**<br>
@@ -142,11 +142,11 @@ System will parse the audio and after converting into text,search database for p
 
 ### 3.1.3 Sign to Text:
 
-This feature will convert the recognized gesture into the textual meaning of the gesture and display the converted text to the user.<br>
+This feature will convert the recognised gesture into the textual meaning of the gesture and display the converted text to the user.<br>
 
 **3.1.3.1 Description and Priority** <br>
 
-System will recognize the appropriate movement of the hands and will search its database to match the movement with the pre-defined gestures. After matching system will add the meaning of the sign and show the output. <br>
+System will recognise the appropriate movement of the hands and will search its database to match the movement with the pre-defined gestures. After matching system will add the meaning of the sign and show the output. <br>
 
 **3.1.3.2 Stimulus** <br>
 
@@ -158,12 +158,12 @@ System will recognize the appropriate movement of the hands and will search its 
 3.select open camera option.<br>
 4.select output as text.<br>
 5.User performs the movement.<br>
-6.Gesture is recognized and has a match.<br>
+6.Gesture is recognised and has a match.<br>
 7.The text is added to the file and displayed to the user.<br>
 
 **Alternative flow of the events:**<br>
 
-1.Gesture could not be recognized due to background noise or standing out of device’s range.<br>
+1.Gesture could not be recognised due to background noise or standing out of device’s range.<br>
 2.User gets a feedback explaining the correct position or existence of noise in the background.<br>
 2.Connection lost . Try again Later.<br>
 
@@ -189,7 +189,7 @@ System will parse the text and search database for pre-defined gesture .After ma
 1.User selects a avatar.<br>
 2.Writes text in text box.<br>
 3.select open camera option.<br>
-4.Text has a match and recognizes with pre-defined gesture .<br>
+4.Text has a match and recognises with pre-defined gesture .<br>
 5.The gesture is added to the file and displayed to the user.<br>
 
 **Alternative flow of the events:**<br>
@@ -249,7 +249,7 @@ This feature will upload any audio recording of max 2 minutes with .mp3 or .wav 
 
 **3.1.7.1 Description and priority:** <br>
 
-System will detect the audio from the recording file and recognize the matched sign from database by searching. Then it will present the the associate sign one by one through the avatar.<br>
+System will detect the audio from the recording file and recognise the matched sign from database by searching. Then it will present the the associate sign one by one through the avatar.<br>
 
 **3.1.7.2 Stimulus:**<br>
 
@@ -327,7 +327,7 @@ The system will take audio as input from the speaker and will convert it into th
 
 ### 3.1.10. Sign Dictionary:
 
-This feature will show a visual representation of the text given by the user by recognizing text.<br>
+This feature will show a visual representation of the text given by the user by recognising text.<br>
 
 **3.1.10.1 Description and priority:**<br>
 
@@ -365,9 +365,9 @@ For the time being, we will use TensorFlow to control the input stream and the p
 
 ### 3.2.3 Error Handling: <br>
 1. Invalid input will provide a pop-up of "Please enter valid input" to the user.
-2. "Can't recognize hand" will show up if the user tries to use the system in absence of light.
+2. "Can't recognise hand" will show up if the user tries to use the system in absence of light.
 3. Absence of required functionality (Ex: trying to get sign output without selecting an avatar, using audio before allowing the system to access the microphone, etc) will be shown in asterisk.
-4. Databases will use sharding to be redundant to prevent loss of data.
+4. Database will use sharding to be redundant to prevent loss of data.
 5. Backups of the databases should be done accordingly with the expansion of signs. <br>
 
 ### 3.2.4 Safety Requirements: <br>
@@ -385,4 +385,4 @@ For the time being, we will use TensorFlow to control the input stream and the p
 -  Mobile camera & mobile microphone with speaker, desktop external camera and microphone with speaker will be required to use this software.<br>
 
 ### 3. External interface requirement:<br>
-- Here the first external requirement is a cloud database. The databasewill accept sign and validate with the predefined signs. Second requirement is specific associated third partysoftware like Zoom, Google Meet.<br>
+- Here the first external requirement is a cloud database. The database will accept sign and validate with the predefined signs. Second requirement is specific associated third party software like Zoom, Google Meet.<br>
