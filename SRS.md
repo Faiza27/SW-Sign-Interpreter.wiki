@@ -103,10 +103,10 @@ System will recognise the appropriate movement of the hands and will search its 
 
 **3.1.1.3. Functional Requirements:**<br>
 
-**REQ-1:**Performed movement must be a pre-defined movement in order to get the meaning of it as return value.<br>
-**REQ-2:**User should be positioned 6 (1.8 m) to 8(2.4 m) feet away from the system.<br>
-**REQ-3:**Background should be external noise free.<br>
-**REQ-4:**Internet connection must be there .<br>
+**REQ-1:** Performed movement must be a pre-defined movement in order to get the meaning of it as return value.<br>
+**REQ-2:** User should be positioned 6 (1.8 m) to 8(2.4 m) feet away from the system.<br>
+**REQ-3:** Background should be external noise free.<br>
+**REQ-4:** Internet connection must be there .<br>
 
 ### 3.1.2. Audio to Sign:
 This feature will convert audio into text and then into sign gesture and display the output gesture to the user.<br>
@@ -134,9 +134,9 @@ System will parse the audio and after converting into text,search database for p
 3.User gets a feedback to reduce noise from background .<br>
 
 **3.1.2.3. Functional Requirements:**<br>
-**REQ-1:**Converted text must be in the database to match with a pre-defined gesture.<br>
-**REQ-2:**Text included in the database should be clear and concise and without ambiguity .<br>
-**REQ-3:**Noise free background and as close as possible to microphone for getting a match with converted text from database.<br>
+**REQ-1:** Converted text must be in the database to match with a pre-defined gesture.<br>
+**REQ-2:** Text included in the database should be clear and concise and without ambiguity .<br>
+**REQ-3:** Noise free background and as close as possible to microphone for getting a match with converted text from database.<br>
 
 
 
@@ -385,4 +385,4 @@ For the time being, we will use TensorFlow to control the input stream and the p
 -  Mobile camera & mobile microphone with speaker, desktop external camera and microphone with speaker will be required to use this software.<br>
 
 ### 3. External interface requirement:<br>
-- Here the first external requirement is a cloud database. The database will accept sign and validate with the predefined signs. Second requirement is specific associated third party software like Zoom, Google Meet.<br>
+Here the first external requirement is a cloud database. The database will accept sign and validate with the predefined signs. Second requirement is specific associated third party software like Zoom, Google Meet.<br>
