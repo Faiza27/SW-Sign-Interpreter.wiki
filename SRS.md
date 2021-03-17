@@ -414,3 +414,4 @@ Here the first external requirement is a cloud database. The database will accep
 **TensorFlow** - TensorFlow is Google's open source AI framework for machine learning and high performance numerical computation and also a Python library which supports many classification and regression algorithms, and more generally, deep learning and neural networks.
 
 
+[SRS_Sign_Language_Interpreter](https://github.com/Faiza27/SW-Sign-Interpreter/blob/main/SRS_Sign_Language_Interpreter.pdf)
