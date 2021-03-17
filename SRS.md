@@ -259,7 +259,7 @@ The system will take input as a valid text and compare it with the internal data
 **REQ-2:**User must have internet connection. <br> 
 
 ### 3.2  Non Functional Requirements
-### 3.2.3 Error Handling: **<br>
+### 3.2.3 Error Handling: <br>
 1. Invalid input will provide a pop-up of "Please enter valid input" to the user.
 2. "Can't recognize hand" will show up if the user tries to use the system in absence of light.
 3. Absence of required functionality (Ex: trying to get sign output without selecting an avatar, using audio before allowing the system to access the microphone, etc) will be shown in asterisk.
