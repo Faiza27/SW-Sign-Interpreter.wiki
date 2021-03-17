@@ -16,15 +16,15 @@ Nazma Sarker (294)  <br>
 
 # Introduction
 
-This document is a Software Requirement Specification of Bengali Sign Language Interpreter application using CNN and TensorFlow. Through this document we are going to provide all specifications ,classes and functionalities as well as what our resultant application will provide. This document will provide specification of external interface which will be with end users, performance features, attributes, that is if our application is portable, maintainability, design constraints on implementation, input-output specifications, implementation language as well as output expectations.
+This document is a Software Requirement Specification of Bengali Sign Language Interpreter application using CNN and TensorFlow. Through this document, we are going to provide all specifications, classes, and functionalities as well as what our resultant application will provide. This document will provide specifications of the external interface which will be with end-users, performance features, attributes, that is if our application is portable, maintainability, design constraints on implementation, input-output specifications, implementation language as well as output expectations.
 
 ### 1.1  Purpose
-The aim of this document is to specify the features, requirements of the final product , specifications and the interface of BSL using TensorFlow. It will explain the scenario of the desired project and necessary steps in order to succeed in the task. To do this throughout the document, overall description of the project, the definition of the problem that this project presents a solution and definitions and abbreviations that are relevant to the project will be provided. The preparation of this SRS will help consider all of the requirements before design begins, and reduce later redesign, recording, and retesting. If there will be any change in the functional requirements or design constraints part, these changes will be stated by giving reference to this SRS in the following documents.
+The aim of this document is to specify the features, requirements of the final product, specifications, and the interface of BSL using TensorFlow. It will explain the scenario of the desired project and necessary steps in order to succeed in the task. To do this throughout the document, overall description of the project, the definition of the problem that this project presents a solution, and definitions and abbreviations that are relevant to the project will be provided. The preparation of this SRS will help consider all of the requirements before design begins and reduce later redesign, recording, and retesting. If there will be any change in the functional requirements or design constraints part, these changes will be stated by giving reference to this SRS in the following documents.
 
 
 ### 1.2  Intended Audience
 
-Project manager, developers and testers will have the access throughout the whole document. Sales and marketing team will only have the access of Introduction and Overall Description part.
+The project manager, developers, and testers will have the access throughout the whole document. Sales and marketing team will only have the access of Introduction and Overall Description part.
 
 ### 1.3  Intended Use
 
@@ -259,4 +259,10 @@ The system will take input as a valid text and compare it with the internal data
 **REQ-2:**User must have internet connection. <br> 
 
 ### 3.2  Non Functional Requirements
+### 3.2.3 Error Handling: **<br>
+1. Invalid input will provide a pop-up of "Please enter valid input" to the user.
+2. "Can't recognize hand" will show up if the user tries to use the system in absence of light.
+3. Absence of required functionality (Ex: trying to get sign output without selecting an avatar, using audio before allowing the system to access the microphone, etc) will be shown in asterisk.
+4. Databases will use sharding to be redundant to prevent loss of data.
+5. Backups of the databases should be done accordingly with the expansion of signs.
 
