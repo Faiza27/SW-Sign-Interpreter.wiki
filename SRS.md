@@ -381,8 +381,8 @@ For the time being, we will use TensorFlow to control the input stream and the p
 - Back-end software: Node js, Django <br>
 - Databases software:  AWS, Google cloud <br>
 ### 2. Hardware interface requirement:<br>
-- Initially windows operating system through user's default web browser <br>
-- Later on the android version will be released.<br>
+-  This will be a hybrid app, the software will be compatible with android, mac and windows operating system, so compatible devices are Android smartphones, Iphone, windows tablets and pc.  <br>
+-  Mobile camera & mobile microphone with speaker, desktop external camera and microphone with speaker will be required to use this software.<br>
 
 ### 3. External interface requirement:<br>
 - Here the first external requirement is a cloud database. The databasewill accept sign and validate with the predefined signs. Second requirement is specific associated third partysoftware like Zoom, Google Meet.<br>
