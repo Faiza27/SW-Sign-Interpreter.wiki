@@ -387,10 +387,10 @@ Here the first external requirement is a cloud database. The database will accep
 2. Only the developer can modify or edit, delete the database. Users don't have access to modify them.
 3. The conversion which took place with the user, can't be decoded by an outside third party.<br>
 
-##Appendices
+## Appendices
 
-#Appendix A
-#Glossary
+# Appendix A
+# Glossary
 
 **AWS** - Amazon Web Service
 
