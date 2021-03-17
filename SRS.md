@@ -386,6 +386,7 @@ Here the first external requirement is a cloud database. The database will accep
 1. System must have a secure database.
 2. Only the developer can modify or edit, delete the database. Users don't have access to modify them.
 3. The conversion which took place with the user, can't be decoded by an outside third party.<br>
+4. For third-party association integrating those apps with sign language converter , all user informations should be safe and not shared with any other apps
 
 ## Appendices
 
