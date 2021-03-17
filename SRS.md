@@ -243,8 +243,8 @@ The system will take input as a valid text and compare it with the internal data
 
 **Normal flow of events:**<br>
 
-1.The user selects a preferred avatar or continues with default one.<br>
-2.The user selects the dictionary option from menu-bar.<br>
+1.The user selects a preferred avatar or continues with the default one.<br>
+2.The user selects the dictionary option from the menu-bar.<br>
 3.Then the user gets redirected to the dictionary interface that asks for input from the user.<br>
 4.The system accepts the user input and checks the validity.<br>
 5.Successful validation brings a pictorial or visual demonstration of that input in sign language.<br>
@@ -256,13 +256,32 @@ The system will take input as a valid text and compare it with the internal data
 
 **3.1.10.3. Functional Requirements:**
 **REQ-1:**Inputted text must be in the database to match with a pre-defined dataset.<br>
-**REQ-2:**User must have internet connection. <br> 
+**REQ-2:**User must have an internet connection. <br> 
 
-### 3.2  Non Functional Requirements
+### 3.2  Non Functional Requirements:<br>
+### 3.2.1 Performance Requirements:<br>
+1. The system must translate sign to text/audio and vice-versa with at least 98\% accuracy.<br>
+2. The system should complete the required conversion in real-time. <br>
+
+### 3.2.2 Design Requirements: <br>
+For the time being, we will use TensorFlow to control the input stream and the python programming language in the Visual Studio will be used with several additional libraries and CNN for neural network implementation. Software architecture will be based on real-time continuous gesture recognition methods. However these are not strictly decided constraints, there will be some changes in the training model and SDK or programming language, etc. Any alteration that we made in the design constraints will be mentioned in the following documents.
+
 ### 3.2.3 Error Handling: <br>
 1. Invalid input will provide a pop-up of "Please enter valid input" to the user.
 2. "Can't recognize hand" will show up if the user tries to use the system in absence of light.
 3. Absence of required functionality (Ex: trying to get sign output without selecting an avatar, using audio before allowing the system to access the microphone, etc) will be shown in asterisk.
 4. Databases will use sharding to be redundant to prevent loss of data.
-5. Backups of the databases should be done accordingly with the expansion of signs.
+5. Backups of the databases should be done accordingly with the expansion of signs. <br>
+
+### 3.2.5 Interface requirement:
+### 1. User interface requirement:<br>
+Front-end software: React <br>
+Back-end software: Node js, Django <br>
+Databases software:  AWS, Google cloud <br>
+### 2. Hardware interface requirement:<br>
+i. Initially windows operating system through user's default web browser
+ii. Later on the android version will be released
+
+### 3. External interface requirement:<br>
+Here the first external requirement is a cloud database. The database will accept sign and validate with the predefined signs. The second requirement is specific associated third-party software. 
 
