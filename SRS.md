@@ -199,6 +199,10 @@ System will detect the audio from the recording file and recognize the matched s
 1.If any sign match for any word is not found then a pop up will show with a message that "Sign not found for audio".<br>
 2.If the recording is not uploaded to the cloud then an error message will show ""Error occurred with uploading file, please try again".<br>
 
+**3.1.7.3. Functional Requirements:**<br>
+**REQ-1:**Internet connection must be there.<br>
+**REQ-2:**Audio to sign feature must be done to initiate this feature.<br>
+
 ### 3.1.9. Association:
 
 This feature will collaborate with third-party communication tools like (Zoom, Google Meet) by which interpretation can be done at online conferences and meet-ups.<br>
@@ -273,6 +277,11 @@ For the time being, we will use TensorFlow to control the input stream and the p
 4. Databases will use sharding to be redundant to prevent loss of data.
 5. Backups of the databases should be done accordingly with the expansion of signs. <br>
 
+### 3.2.4 Safety Requirements: <br>
+1. System must have a secure database.
+2. Only the developer can modify or edit, delete the database. Users don't have access to modify them.
+3. The conversion which took place with the user, can't be decoded by an outside third party.
+
 ### 3.2.5 Interface requirement:
 ### 1. User interface requirement:<br>
 - Front-end software: React <br>
@@ -285,10 +294,4 @@ For the time being, we will use TensorFlow to control the input stream and the p
 ### 3. External interface requirement:<br>
 - Here the first external requirement is a cloud database. The database will accept sign and validate with the predefined signs. 
 - The second requirement is specific associated third-party software. <br>
-
-### 3.2.4 Safety Requirements: <br>
-1. System must have a secure database.
-2. Only the developer can modify or edit, delete the database. Users don't have access to modify them.
-3. The conversion which took place with the user, can't be decoded by an outside third party.
-
 
