@@ -411,6 +411,6 @@ Here the first external requirement is a cloud database. The database will accep
 
 **SRS** - Software Requirement Specification.
 
-**TensorFlow** - It is an open source artificial intelligence library, using data flow graphs to build models.
+**TensorFlow** - TensorFlow is Google's open source AI framework for machine learning and high performance numerical computation and also a Python library which supports many classification and regression algorithms, and more generally, deep learning and neural networks.
 
 
