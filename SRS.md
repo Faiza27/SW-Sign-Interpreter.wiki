@@ -279,7 +279,7 @@ Front-end software: React <br>
 Back-end software: Node js, Django <br>
 Databases software:  AWS, Google cloud <br>
 ### 2. Hardware interface requirement:<br>
-i. Initially windows operating system through user's default web browser
+i. Initially windows operating system through user's default web browser <br>
 ii. Later on the android version will be released
 
 ### 3. External interface requirement:<br>
