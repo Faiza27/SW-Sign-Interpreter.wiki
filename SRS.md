@@ -131,9 +131,9 @@ System will parse the text and search database for pre-defined gesture .After ma
 
 **3.1.2.3. Functional Requirements:**<br>
 
-**REQ-1:**Inputted text must be in the database to match with a pre-defined gesture.<br>
-**REQ-2:**Text included in the database should be clear and concise and without ambiguity .<br>
-**REQ-3:**Internet connection must be there.<br>
+**REQ-1:** Inputted text must be in the database to match with a pre-defined gesture.<br>
+**REQ-2:** Text included in the database should be clear and concise and without ambiguity .<br>
+**REQ-3:** Internet connection must be there.<br>
 
 ### 3.1.3. Choose Avatar:
 
@@ -176,15 +176,15 @@ System will provide some voice personalities. After the user chooses their prefe
 **Alternative flow of the events:**<br>
 There’s no alternative flow for this functionality.<br>
 
-### 3.1.5. Recording to sign:<br>
+### 3.1.7. Recording to sign:<br>
 
 This feature will upload any audio recording of max 2 minutes with .mp3 or .wav file format to the cloud server of the application and show the sign output of the audio through avatar.<br>
 
-**3.1.5.1 Description and priority:** <br>
+**3.1.7.1 Description and priority:** <br>
 
 System will detect the audio from the recording file and recognize the matched sign from database by searching. Then it will present the the associate sign one by one through the avatar.<br>
 
-**3.1.5.2 Stimulus:**<br>
+**3.1.7.2 Stimulus:**<br>
 
 **Data flow:**<br>
 
@@ -200,8 +200,33 @@ System will detect the audio from the recording file and recognize the matched s
 2.If the recording is not uploaded to the cloud then an error message will show ""Error occurred with uploading file, please try again".<br>
 
 **3.1.7.3. Functional Requirements:**<br>
-**REQ-1:**Internet connection must be there.<br>
-**REQ-2:**Audio to sign feature must be done to initiate this feature.<br>
+**REQ-1:** Internet connection must be there.<br>
+**REQ-2:** Audio to sign feature must be done to initiate this feature.<br>
+
+### 3.1.8. Reload:<br>
+
+This feature will show the sign output again which was just shown on display.<br>
+
+**3.1.7.1 Description and priority:**<br>
+
+System will store every sign output as cache and delete the second last sign every time after the last sign encounters. Then it will show the stored sign using the avatar.<br>
+
+**3.1.7.2 Stimulus:**
+
+**Data flow:**
+
+**Normal flow of events:**<br>
+1.User clicks the option for reload on the display.<br>
+2.User sees the previous sign through the selected avatar.<br>
+
+**Alternative flow of the events:**<br>
+1.If the system can’t store the sign then an error message will show "Failed to reload. Please input again."
+2.If the sign output isn’t produced then an error message will show "Couldn’t find match. Please try again."
+
+**3.3.1.7.3. Functional Requirements:**
+
+**REQ-1:** Sign output must be produced.<br>
+**REQ-2:** Showing though avatar must be functional.<br>
 
 ### 3.1.9. Association:
 
@@ -230,8 +255,8 @@ The system will take audio as input from the speaker and will convert it into th
 
 **3.1.9.3. Functional Requirements:**<br>
 
-**REQ-1:**Inputted text must be in the database to match with a pre-defined dataset.<br>
-**REQ-2:**User must have internet connectivity.<br>
+**REQ-1:** Inputted text must be in the database to match with a pre-defined dataset.<br>
+**REQ-2:** User must have internet connectivity.<br>
 
 ### 3.1.10. Sign Dictionary:
 
@@ -241,6 +266,7 @@ This feature will show a visual representation of the text given by the user by 
 
 The system will take input as a valid text and compare it with the internal dataset of sign language. If the match is found a pictorial display will be shown in the case of a single alphabet or number. In the case of a sentence, a visual demonstration will guide the user.
 <br>
+
 **3.1.10.2 Stimulus:**<br>
 
 **Data flow:**<br>
@@ -258,9 +284,9 @@ The system will take input as a valid text and compare it with the internal data
 1.User input doesn’t match with dictionary database, shows a pop up of "no match found". <br>
 2.User gets a list of similar words as a suggestion of the following input. <br>
 
-**3.1.10.3. Functional Requirements:**
-**REQ-1:**Inputted text must be in the database to match with a pre-defined dataset.<br>
-**REQ-2:**User must have an internet connection. <br> 
+**3.1.10.3. Functional Requirements:**<br>
+**REQ-1:** Inputted text must be in the database to match with a pre-defined dataset.<br>
+**REQ-2:** User must have an internet connection. <br> 
 
 ### 3.2  Non Functional Requirements:<br>
 ### 3.2.1 Performance Requirements:<br>
