@@ -385,6 +385,4 @@ For the time being, we will use TensorFlow to control the input stream and the p
 - Later on the android version will be released.<br>
 
 ### 3. External interface requirement:<br>
-- Here the first external requirement is a cloud database. The database will accept sign and validate with the predefined signs. <br>
-- The second requirement is specific associated third-party software. <br>
-
+- Here the first external requirement is a cloud database. The databasewill accept sign and validate with the predefined signs. Second requirement is specific associated third partysoftware like Zoom, Google Meet.<br>
