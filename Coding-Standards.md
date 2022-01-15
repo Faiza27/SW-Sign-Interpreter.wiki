@@ -4,18 +4,18 @@ Python is a scripting language and it is quite simple.To ensure properly formatt
 
 
 ## Variable Naming Convention:
-A variable can have a short name with lower case (like x and y) or a more descriptive name (age, carname, total_volume)  .In python variable we don’t have to define the type of variable.We can also use camelcase for python variable naming convention.
-We will follow the camelcase pattern for variable naming. 
+A variable can have a short name with lower case (like x and y) or a more descriptive name (age, carname, total_volume). In python variable we don’t have to define the type of variable. We can also use camelCase for python variable naming convention.
+We will follow the camelCase pattern for variable naming. 
 Example:
-If we want to count the total salary of a person we can assign the variable name
-totalSalary;
-Or for average of some marks the variable name can be: 
-averageMarks;
+
+                                     totalSalary;
+                                     averageMarks;
+
 Rules for Python variables:
-A variable name must start with a letter or the underscore character
-A variable name cannot start with a number
-A variable name can only contain alpha-numeric characters and underscores (A-z, 0-9, and _ )
-Variable names are case-sensitive (age, Age and AGE are three different variables).
+* A variable name must start with a letter or the underscore character
+* A variable name cannot start with a number
+* A variable name can only contain alpha-numeric characters and underscores (A-z, 0-9, and _ )
+* Variable names are case-sensitive (age, Age and AGE are three different variables).
  
  
 
@@ -24,16 +24,17 @@ Variable names are case-sensitive (age, Age and AGE are three different variable
 
 
 
-##Method  and Class naming convention:
-Method names should have lowercase letters with words separately by underscores.To avoid name clashes with subclasses,use two leading underscores to invoke Python’s naming convention.Non-public method should begin with a single underscore.
-Class name start with CamelCase.For example:
+## Method  and Class naming convention:
+Method names should have lowercase letters with words separately by underscores. To avoid name clashes with subclasses, use two leading underscores to invoke Python’s naming convention. Non-public method should begin with a single underscore.
+Class name start with camelCase.
+For example:
 
-class ImageLabel(object):#This is class
-   def next_frame(self):#This is method
-      print("This is our image Frame")
-image = ImageLabel()
-image.next_frame()
-Output: This is our Image Frame
+                                         class ImageLabel(object):#This is class
+                                             def next_frame(self):#This is method
+                                                 print("This is our image Frame")
+                                             image = ImageLabel()
+                                             image.next_frame()
+                                             Output: This is our Image Frame
 
 
 
@@ -49,13 +50,6 @@ Constants are usually defined on a module level and written in all capital lette
             PI = 3.14
             MAX_NUMBER = 1000
 
-## Class Naming Convention:
-* Start each word with a capital letter. 
-* Do not separate words with underscores.
-* Class names should normally use the CapWords convention.
-* Python’s built-in classes, however are typically lowercase words
-### Example:
-            class CoffeeMachine:
 
 ## Instance Variables
 * Instance variable names should be all lower case
@@ -73,26 +67,31 @@ Constants are usually defined on a module level and written in all capital lette
 
 ## Class variables 
 * Class variable names should be all lower case
-* Words in an class variable name should be separated by an underscore
-* Non-public class variables should begin with a single underscore
-* If a class name needs to be mangled, two underscores may begin its name
 
 ### Example:
-                class Shark:
-                    animal_type = "fish"
+               class ImageLabel(object):
+                     image = ImageLabel()
+                   
+
+
 
 ## Package Naming Convention:
 * Package names should be all lower case
 * When multiple words are needed, an underscore should separate them
 * It is usually preferable to stick to 1 word names
+* Name should be related to  the actual package.
+
+
 
 ### Example:  
               import pkg.mod1
+              
 
 ## Modules:
 * Module names should be all lower case
 * When multiple words are needed, an underscore should separate them
 * It is usually preferable to stick to 1 word names
+
 * When using a function from a module, use the syntax: **module_name.function_name.**
 ### Example:
               import mymodule
@@ -104,8 +103,8 @@ Constants are usually defined on a module level and written in all capital lette
 * Class methods should have their first argument named ‘cls’
 
 ### Example:
-             class MyClass:
-                 def method(self):
+             class ImageLabel:
+                 def load(self,image):
                      return 'instance method called', self
 
              @classmethod             # The @classmethod form is a function decorator 
