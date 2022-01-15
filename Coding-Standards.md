@@ -121,7 +121,7 @@ There are certain rules we need to follow while we are deciding a name for the O
                      return 'instance method called', self
 
              @classmethod             # The @classmethod form is a function decorator 
-                 def classmethod(cls):
+                 def class_method(cls):
                      return 'class method called', cls
 
 
