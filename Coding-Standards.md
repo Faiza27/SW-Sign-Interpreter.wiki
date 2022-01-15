@@ -4,39 +4,43 @@ Python is a scripting language and it is quite simple.To ensure properly formatt
 
 
 ## Variable Naming Convention:
-Variable names should be meaningful. Instead of x, we can write first_number.
-
+A variable can have a short name with lower case (like x and y) or a more descriptive name (age, carname, total_volume)  .In python variable we don’t have to define the type of variable.We can also use camelcase for python variable naming convention.
+We will follow the camelcase pattern for variable naming. 
+Example:
+If we want to count the total salary of a person we can assign the variable name
+totalSalary;
+Or for average of some marks the variable name can be: 
+averageMarks;
 Rules for Python variables:
-* A variable name must start with a letter or the underscore character
-* A variable name cannot start with a number
-* A variable name can only contain alpha-numeric characters and underscores (A-z, 0-9, and _ )
-* Variable names are case-sensitive (age, Age and AGE are three different variables)
-* Variables can't start with $, &, % characters
-* If variables consist of multiple words, they must be joined using underscore (_) and not whitespaces.
-### Example:
-             #Legal variable names:
-              myvar = "John"
-              my_var = "John"
-              _my_var = "John"
-              myVar = "John"
-              MYVAR = "John"
-              myvar2 = "John"
-
-              #Illegal variable names:
-              2myvar = "John"
-              my-var = "John"
-              my var = "John"
+A variable name must start with a letter or the underscore character
+A variable name cannot start with a number
+A variable name can only contain alpha-numeric characters and underscores (A-z, 0-9, and _ )
+Variable names are case-sensitive (age, Age and AGE are three different variables).
+ 
+ 
 
 
-## Method Naming Convention:
-Method names should have lowercase letters with words separately by underscores.To avoid name clashes with sub-classes,use two leading underscores to invoke Python’s naming convention.Non-public method should begin with a single underscore.
-### Example:
-            class Pet(object):        #This is class
-            def my_method(self):      #This is method
-                print("I am a Cat")
-            cat = Pet()
-            cat.my_method()
-Output: I am a Cat
+
+
+
+
+##Method  and Class naming convention:
+Method names should have lowercase letters with words separately by underscores.To avoid name clashes with subclasses,use two leading underscores to invoke Python’s naming convention.Non-public method should begin with a single underscore.
+Class name start with CamelCase.For example:
+
+class ImageLabel(object):#This is class
+   def next_frame(self):#This is method
+      print("This is our image Frame")
+image = ImageLabel()
+image.next_frame()
+Output: This is our Image Frame
+
+
+
+
+
+
+
 
 ## Constant Naming Convention:
 
