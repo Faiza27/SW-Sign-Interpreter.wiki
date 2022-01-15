@@ -74,6 +74,19 @@ Constants are usually defined on a module level and written in all capital lette
                    
 
 
+## Object naming Convention:
+
+There are certain rules we need to follow while we are deciding a name for the Object in python.
+*  We should use all lowercase while deciding a name for an Object.
+* Choose a very short name.
+* If there are multiple words in your object name then they should be separated by an underscore(_).
+### Example
+            class EmployeeSalary:
+                  def __init__(self, name, salary):
+                    self.name = name
+                    self.salary = salary
+
+            employee= EmployeeSalary("John",1200)
 
 ## Package Naming Convention:
 * Package names should be all lower case
